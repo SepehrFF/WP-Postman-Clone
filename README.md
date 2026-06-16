@@ -7,32 +7,25 @@ A professional, high-performance API testing tool developed with **React**, **Ty
 ## 📋 Features & Functionalities
 
 ### 1. User Interface & Experience (UI/UX)
-* **Responsive Design**: Built with Tailwind CSS, ensuring a clean and usable interface on different screen sizes.
-* **Dark Mode**: Supports a sleek dark-themed UI to reduce eye strain during long development sessions.
-* **Multi-Tab Interface**: Allows managing and working on multiple API requests simultaneously in separate tabs.
+* **Responsive Design**: Built with Tailwind CSS, ensuring a clean and usable interface.
+* **Dark Mode**: Supports a sleek dark-themed UI to reduce eye strain.
+* **Multi-Tab Interface**: Manage multiple API requests concurrently in separate tabs.
 * **Loading States**: Provides visual feedback during network requests.
 
 ### 2. HTTP Request Management
 * **Method Selection**: Supports all standard HTTP methods: `GET`, `POST`, `PUT`, `PATCH`, and `DELETE`.
 * **URL & Variables**: Robust URL handling with support for environment variables (e.g., using `{{base_url}}`).
 * **Dynamic Configurations**: 
-    * **Query Parameters**: Easily add, edit, or remove parameters with enable/disable toggles.
+    * **Query Parameters**: Easily add, edit, or remove parameters.
     * **Headers**: Manage custom request headers with ease.
-    * **JSON Body Editor**: A dedicated area for raw `JSON` input to test POST/PUT/PATCH requests.
+    * **JSON Body Editor**: A dedicated area for raw `JSON` input.
 * **Response View**: Clearly displays the server's status code, response time, and the response body.
 
 ### 3. Data Persistence & Management
-* **History Tracking**: Automatically saves all your past requests in `localStorage` for quick access.
-* **Collections**: Organize requests into custom folders (Collections) for better project management.
-* **Clear All**: A utility function to quickly reset the current tab and clear all fields.
-* **Import/Export**: Easily back up your collections to a `JSON` file and restore them whenever needed.
-
----
-
-## 🛠 Project Architecture
-* **State Management**: Uses React Context API (`TabContext`, `HistoryContext`, `CollectionContext`) to ensure seamless data flow.
-* **Persistence**: Synchronizes data with browser `localStorage` under the key `postman_collections`.
-* **Request Engine**: Powered by the native `fetch` API, enabling direct and performant communication with servers.
+* **History Tracking**: Automatically saves all your past requests in `localStorage`.
+* **Collections**: Organize requests into custom folders (Collections).
+* **Clear All**: A utility function to quickly reset the current tab.
+* **Import/Export**: Easily back up your collections to a `JSON` file.
 
 ---
 
@@ -45,6 +38,7 @@ Ensure you have [Node.js](https://nodejs.org/) installed on your computer.
 
 ### 2. Installation
 Open your terminal in the project directory and run the following command to install all necessary dependencies:
+
 ```bash
 npm install
 3. Starting the Server
