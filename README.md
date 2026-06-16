@@ -1,54 +1,71 @@
-# API Tester Application
+API Tester Application
 
-A professional, high-performance API testing tool developed with **React**, **TypeScript**, and **Tailwind CSS**. This application is designed to act as a lightweight, efficient, and user-friendly alternative to Postman for testing and organizing HTTP requests.
+A professional, high-performance API testing tool developed with React, TypeScript, and Tailwind CSS. This application is designed to act as a lightweight, efficient, and user-friendly alternative to Postman for testing and organizing HTTP requests.
 
----
+📋 Features & Functionalities
 
-## 📋 Features & Functionalities
+1. User Interface & Experience (UI/UX)
 
-### 1. User Interface & Experience (UI/UX)
-* **Responsive Design**: Built with Tailwind CSS, ensuring a clean and usable interface.
-* **Dark Mode**: Supports a sleek dark-themed UI to reduce eye strain.
-* **Multi-Tab Interface**: Manage multiple API requests concurrently in separate tabs.
-* **Loading States**: Provides visual feedback during network requests.
+Responsive Design: Built with Tailwind CSS, ensuring a clean and usable interface.
 
-### 2. HTTP Request Management
-* **Method Selection**: Supports all standard HTTP methods: `GET`, `POST`, `PUT`, `PATCH`, and `DELETE`.
-* **URL & Variables**: Robust URL handling with support for environment variables (e.g., using `{{base_url}}`).
-* **Dynamic Configurations**: 
-    * **Query Parameters**: Easily add, edit, or remove parameters.
-    * **Headers**: Manage custom request headers with ease.
-    * **JSON Body Editor**: A dedicated area for raw `JSON` input.
-* **Response View**: Clearly displays the server's status code, response time, and the response body.
+Dark Mode: Supports a sleek dark-themed UI to reduce eye strain.
 
-### 3. Data Persistence & Management
-* **History Tracking**: Automatically saves all your past requests in `localStorage`.
-* **Collections**: Organize requests into custom folders (Collections).
-* **Clear All**: A utility function to quickly reset the current tab.
-* **Import/Export**: Easily back up your collections to a `JSON` file.
+Multi-Tab Interface: Manage multiple API requests concurrently in separate tabs.
 
----
+Loading States: Provides visual feedback during network requests.
 
-## 🚀 How to Run the Project
+2. HTTP Request Management
+
+Method Selection: Supports all standard HTTP methods: GET, POST, PUT, PATCH, and DELETE.
+
+URL & Variables: Robust URL handling with support for environment variables (e.g., using {{base_url}}).
+
+Dynamic Configurations:
+
+Query Parameters: Easily add, edit, or remove parameters.
+
+Headers: Manage custom request headers with ease.
+
+JSON Body Editor: A dedicated area for raw JSON input.
+
+Response View: Clearly displays the server's status code, response time, and the response body.
+
+3. Data Persistence & Management
+
+History Tracking: Automatically saves all your past requests in localStorage.
+
+Collections: Organize requests into custom folders (Collections).
+
+Clear All: A utility function to quickly reset the current tab.
+
+Import/Export: Easily back up your collections to a JSON file.
+
+🚀 How to Run the Project
 
 Follow these steps to set up the project on your local machine:
 
-### 1. Prerequisites
-Ensure you have [Node.js](https://nodejs.org/) installed on your computer.
+1. Prerequisites
 
-### 2. Installation
+Ensure you have Node.js installed on your computer.
+
+2. Installation
+
 Open your terminal in the project directory and run the following command to install all necessary dependencies:
 
-```bash
 npm install
+
+
 3. Starting the Server
+
 After the installation is complete, start the development server using:
 
-Bash
 npm run dev
+
+
 Once the server is running, the terminal will show a local address (usually http://localhost:5173). Open this link in your web browser to use the application.
 
 💡 Usage Guide
+
 Managing Tabs: Use the + button in the Tab Bar to create a new request tab.
 
 Environment Variables: Click on the Settings button in the header to define variables like base_url. You can then use them in the URL bar (e.g., {{base_url}}/posts).
