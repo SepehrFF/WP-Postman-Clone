@@ -1,4 +1,4 @@
-# API Tester Application
+# Postman-Clone Application
 
 A professional, high-performance API testing tool developed with **React**, **TypeScript**, and **Tailwind CSS**. This application is designed to act as a lightweight, efficient, and user-friendly alternative to Postman for testing and organizing HTTP requests.
 
